@@ -1,7 +1,7 @@
 class NitroCli < Formula
   desc "ChilliCream Nitro Command Line"
   homepage "https://chillicream.com"
-  version "16.8.1"
+  version "16.8.2"
   license "MIT"
 
   livecheck do
@@ -11,23 +11,23 @@ class NitroCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/ChilliCream/graphql-platform/releases/download/16.8.1/nitro-osx-arm64.zip"
-      sha256 "7f83775378593a33975726c48f5be27b08d710fd5ffd02265578e138ab5b38b3"
+      url "https://github.com/ChilliCream/graphql-platform/releases/download/16.8.2/nitro-osx-arm64.zip"
+      sha256 "8a89a69c3666e77b792ee7c3bd7c8cf83a2e1489ed85a76674dd53dddaf65520"
     end
     on_intel do
-      url "https://github.com/ChilliCream/graphql-platform/releases/download/16.8.1/nitro-osx-x64.zip"
-      sha256 "1083813f7c253be0b80e9c486ab9d77e46c522a4c7ce4b6da4f0882796927c92"
+      url "https://github.com/ChilliCream/graphql-platform/releases/download/16.8.2/nitro-osx-x64.zip"
+      sha256 "8cecd89b9170dbd3d7cd8f5e566470640fd18586a9b218f8afdb8b5abbc6d01b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ChilliCream/graphql-platform/releases/download/16.8.1/nitro-linux-arm64.tar.gz"
-      sha256 "ed6b6cdaf0cc4a97cc653feb1c65ab480b09b1763fc3c17696f2fc56250293e8"
+      url "https://github.com/ChilliCream/graphql-platform/releases/download/16.8.2/nitro-linux-arm64.tar.gz"
+      sha256 "14d4f6408d6d3ae50699835f96a1cc8a99474339a546fcdff01f3c43c74854ca"
     end
     on_intel do
-      url "https://github.com/ChilliCream/graphql-platform/releases/download/16.8.1/nitro-linux-x64.tar.gz"
-      sha256 "560a08d83dea9ab09bd135c63999b528e0b8cda247eb825ca6f58417e4faaae4"
+      url "https://github.com/ChilliCream/graphql-platform/releases/download/16.8.2/nitro-linux-x64.tar.gz"
+      sha256 "f37d27974fcd4e7efafc66f8110f6ff2e26aa723cf3d655047a91ab4475a2575"
     end
   end
 
